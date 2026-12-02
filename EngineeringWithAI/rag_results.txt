@@ -1,0 +1,12 @@
+[2026-12-02 12:08:22]
+Question: what is the input impedence
+Mode: RAG (top_k=5)
+Retrieved: p2(table), p3(table), p2(text), p3(text), p2(text)
+Time: 153.80 s
+Answer: According to the datasheet on page 2, the input impedance is:
+
+51 kΩ
+
+(Page 2, under "Input" section)
+------------------------------------------------------------
+
